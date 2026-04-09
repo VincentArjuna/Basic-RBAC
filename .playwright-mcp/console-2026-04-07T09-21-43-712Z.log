@@ -1,0 +1,53 @@
+[     148ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://localhost:8001/_boost/browser-logs @ http://localhost:8001/admin/users:52
+[     470ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8001/admin/users:111
+[  357461ms] Error: Page not found: admin/users/show
+    at resolve (http://127.0.0.1:5173/resources/js/app.tsx:13:24)
+[  437230ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://localhost:8001/_boost/browser-logs @ http://localhost:8001/settings/profile:52
+[  437354ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8001/settings/profile:111
+[  484688ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://localhost:8001/_boost/browser-logs @ http://localhost:8001/settings/profile:52
+[  484885ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8001/settings/profile:111
+[  611377ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://localhost:8001/_boost/browser-logs @ http://localhost:8001/settings/profile:52
+[  612128ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8001/settings/profile:111
+[ 1561246ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/resources/js/routes/profile/index.ts?t=1775555264959:0
+[ 1561247ms] [ERROR] [vite] Failed to reload /home/vincent/laravel/basic-rbac/resources/js/pages/settings/profile.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:8001/settings/profile:111
+[ 1561288ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/resources/js/routes/verification/index.ts?t=1775555264967:0
+[ 1561317ms] [ERROR] [vite] Failed to reload /resources/js/components/user-menu-content.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:8001/settings/profile:111
+[ 1561330ms] [ERROR] [vite] Failed to reload /resources/js/components/app-sidebar.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:8001/settings/profile:111
+[ 1561474ms] [ERROR] [vite] Failed to reload /resources/js/components/user-menu-content.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:8001/settings/profile:111
+[ 1606730ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/resources/js/routes/profile/index.ts?t=1775555310437:0
+[ 1606731ms] [ERROR] [vite] Failed to reload /home/vincent/laravel/basic-rbac/resources/js/pages/settings/profile.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:8001/settings/profile:111
+[ 1606732ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/resources/js/routes/verification/index.ts?t=1775555310436:0
+[ 1606745ms] [ERROR] [vite] Failed to reload /resources/js/layouts/settings/layout.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:8001/settings/profile:111
+[ 1606757ms] [ERROR] [vite] Failed to reload /home/vincent/laravel/basic-rbac/resources/js/pages/settings/profile.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:8001/settings/profile:111
+[ 1606759ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/resources/js/routes/appearance/index.ts?t=1775555310440:0
+[ 1606759ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/resources/js/routes/security/index.ts?t=1775555310433:0
+[ 1606766ms] [ERROR] [vite] Failed to reload /home/vincent/laravel/basic-rbac/resources/js/pages/settings/profile.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:8001/settings/profile:111
+[ 1606769ms] [ERROR] [vite] Failed to reload /resources/js/layouts/settings/layout.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:8001/settings/profile:111
+[ 1606770ms] [ERROR] [vite] Failed to reload /resources/js/components/user-menu-content.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:8001/settings/profile:111
+[ 1606771ms] [ERROR] [vite] Failed to reload /resources/js/layouts/settings/layout.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:8001/settings/profile:111
+[ 1606775ms] [ERROR] [vite] Failed to reload /resources/js/components/user-menu-content.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:8001/settings/profile:111
+[ 1606783ms] [ERROR] [vite] Failed to reload /resources/js/components/app-sidebar.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:8001/settings/profile:111
+[ 1617131ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://localhost:8001/_boost/browser-logs @ http://localhost:8001/settings/profile:52
+[ 1617192ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/resources/js/routes/index.ts?t=1775555310572:0
+[ 1617197ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8001/settings/profile:111
+[ 1617511ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://localhost:8001/_boost/browser-logs @ http://localhost:8001/settings/profile:52
+[ 1617596ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8001/settings/profile:111
+[ 1628898ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://localhost:8001/_boost/browser-logs @ http://localhost:8001/settings/profile:52
+[ 1628943ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8001/settings/profile:111
+[ 1652001ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://localhost:8001/_boost/browser-logs @ http://localhost:8001/settings/profile:52
+[ 1652082ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8001/settings/profile:111
+[ 1667141ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://localhost:8001/_boost/browser-logs @ http://localhost:8001/settings/profile:52
+[ 1667265ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8001/settings/profile:111
+[ 1679966ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://localhost:8001/_boost/browser-logs @ http://localhost:8001/settings/profile:52
+[ 1680008ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8001/settings/profile:111
+[ 1680146ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:5173/resources/js/actions/App/Http/Controllers/Settings/ProfileController.ts?t=1775555383872:0
+[ 1680146ms] [ERROR] [vite] Failed to reload /home/vincent/laravel/basic-rbac/resources/js/pages/settings/profile.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:8001/settings/profile:111
+[ 1680147ms] [ERROR] [vite] Failed to reload /resources/js/components/delete-user.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:8001/settings/profile:111
+[ 2401831ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://localhost:8001/_boost/browser-logs @ http://localhost:8001/settings/profile:52
+[ 2401941ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8001/settings/profile:111
+[ 2430573ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://localhost:8001/_boost/browser-logs @ http://localhost:8001/settings/profile:52
+[ 2430762ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8001/settings/profile:111
+[ 2455185ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://localhost:8001/_boost/browser-logs @ http://localhost:8001/settings/profile:52
+[ 2455557ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8001/settings/profile:111
+[ 2482780ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://localhost:8001/_boost/browser-logs @ http://localhost:8001/settings/profile:52
+[ 2482959ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8001/settings/profile:111

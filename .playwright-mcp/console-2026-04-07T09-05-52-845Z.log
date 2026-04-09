@@ -1,0 +1,14 @@
+[      73ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://localhost:8001/_boost/browser-logs @ http://localhost:8001/login:52
+[     157ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8001/login:111
+[   15271ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://localhost:8001/_boost/browser-logs @ http://localhost:8001/login:52
+[   15389ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8001/login:111
+[  231452ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://localhost:8001/_boost/browser-logs @ http://localhost:8001/login:52
+[  231508ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8001/login:111
+[  309982ms] The requested module '/resources/js/routes/index.ts' does not provide an export named 'adminUsers'
+[  359534ms] [LOG] 🔍 Browser logger active (MCP server detected). Posting to: http://localhost:8001/_boost/browser-logs @ http://localhost:8001/dashboard:52
+[  359604ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:8001/dashboard:111
+[  405281ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://127.0.0.1:5173/resources/js/routes/index.ts?t=1775553158058:0
+[  405282ms] [ERROR] [vite] Failed to reload /resources/js/layouts/auth/auth-simple-layout.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:8001/dashboard:111
+[  405282ms] [ERROR] [vite] Failed to reload /resources/js/components/app-sidebar.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:8001/dashboard:111
+[  405283ms] [ERROR] [vite] Failed to reload /home/vincent/laravel/basic-rbac/resources/js/pages/dashboard.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:8001/dashboard:111
+[  405283ms] [ERROR] [vite] Failed to reload /resources/js/components/user-menu-content.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:8001/dashboard:111
